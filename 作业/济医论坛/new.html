@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>发帖 · 济医论坛</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">济医<span>·</span>论坛</a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="forum.html">版块</a></li>
+        <li><a href="new.html">发帖</a></li>
+        <li><a href="members.html">会员</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li><a href="profile.html">个人主页</a></li>
+      </ul>
+      <div class="nav-auth" id="nav-auth"></div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head"><h2>发布新主题</h2></div>
+      <p class="result-hint">标题写清主题，内容说明背景；表单仅做前端演示，提交后不会发送到服务器。</p>
+
+      <form class="form-card" id="new-form" novalidate>
+        <div class="form-row">
+          <label for="new-title">标题</label>
+          <input type="text" id="new-title" name="title" placeholder="一句话说清你的主题，至少 5 个字">
+          <p class="error-msg"></p>
+        </div>
+        <div class="form-row">
+          <label for="new-category">选择版块</label>
+          <select id="new-category" name="category"></select>
+        </div>
+        <div class="form-row">
+          <label for="new-content">正文</label>
+          <textarea id="new-content" name="content" placeholder="补充背景、问题或想分享的内容，至少 10 个字"></textarea>
+          <p class="error-msg"></p>
+        </div>
+        <button type="submit" class="btn btn-primary">发布主题</button>
+        <div class="form-success" id="new-success">主题已提交（演示），感谢分享！</div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>© 2026 济医论坛 · 小型交流社区</div>
+      <div class="footer-links">
+        <a href="forum.html">版块</a>
+        <a href="new.html">发帖</a>
+        <a href="members.html">会员</a>
+        <a href="about.html">关于</a>
+        <a href="profile.html">个人主页</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

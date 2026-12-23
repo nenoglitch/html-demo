@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>济医论坛 · 首页</title>
+  <meta name="description" content="一个面向同学的小型校园论坛，交流学习、技术与校园生活">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">济医<span>·</span>论坛</a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="forum.html">版块</a></li>
+        <li><a href="new.html">发帖</a></li>
+        <li><a href="members.html">会员</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li><a href="profile.html">个人主页</a></li>
+      </ul>
+      <div class="nav-auth" id="nav-auth"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">小型校园论坛 · 友好交流</span>
+        <h1>学习、技术与日常，<br>都在这个版块里聊聊</h1>
+        <p class="lead">
+          济医论坛是一个同学之间的交流空间：课程求助、技术分享、校园生活和轻松闲聊。
+          发帖、回复、交换书单与经验，慢慢把这里沉淀成大家愿意常来的地方。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="forum.html">浏览版块</a>
+          <a class="btn btn-ghost" href="new.html">发布新主题</a>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>热门主题</h2>
+          <a class="more" href="forum.html">查看全部 →</a>
+        </div>
+        <div class="thread-list" id="hot-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>© 2026 济医论坛 · 小型交流社区</div>
+      <div class="footer-links">
+        <a href="forum.html">版块</a>
+        <a href="new.html">发帖</a>
+        <a href="members.html">会员</a>
+        <a href="about.html">关于</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,9 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+
+# 日志
+*.log

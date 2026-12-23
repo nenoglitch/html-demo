@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录 · 济医论坛</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">济医<span>·</span>论坛</a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="forum.html">版块</a></li>
+        <li><a href="new.html">发帖</a></li>
+        <li><a href="members.html">会员</a></li>
+        <li><a href="about.html">关于</a></li>
+         <li><a href="profile.html">个人主页</a></li>
+      </ul>
+      <div class="nav-auth" id="nav-auth"></div>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <div class="container">
+      <div class="auth-layout">
+        <aside class="auth-side">
+          <h2>欢迎回来，<br>继续参与版块讨论</h2>
+          <p>登录后可以发表主题、回复帖子，同步你在论坛里的身份。</p>
+          <ul class="side-points">
+            <li>按版块浏览学习与技术讨论</li>
+            <li>在帖子下回复交流、交换经验</li>
+            <li>发布自己的新主题</li>
+          </ul>
+        </aside>
+
+        <section class="auth-main">
+          <h1 class="auth-title">登录</h1>
+          <p class="auth-sub">还没有账号？<a href="register.html">立即注册</a></p>
+
+          <div class="auth-error-banner" id="auth-error"></div>
+
+          <form class="auth-form" id="login-form" novalidate>
+            <div class="form-row">
+              <label for="login-username">用户名</label>
+              <input type="text" id="login-username" name="username" placeholder="输入用户名" autocomplete="username">
+              <p class="error-msg"></p>
+            </div>
+            <div class="form-row">
+              <label for="login-password">密码</label>
+              <input type="password" id="login-password" name="password" placeholder="输入密码" autocomplete="current-password">
+              <p class="error-msg"></p>
+            </div>
+            <div class="auth-options">
+              <label><input type="checkbox" name="remember"> 记住我</label>
+              <a href="login.html">忘记密码？</a>
+            </div>
+            <button type="submit" class="btn btn-primary">登录</button>
+          </form>
+
+          <p class="auth-switch">新用户？<a href="register.html">创建一个账号</a></p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>© 2026 济医论坛 · 小型交流社区</div>
+      <div class="footer-links">
+        <a href="forum.html">版块</a>
+        <a href="new.html">发帖</a>
+        <a href="members.html">会员</a>
+        <a href="about.html">关于</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

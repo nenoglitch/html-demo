@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>主题详情 · 济医论坛</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">济医<span>·</span>论坛</a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="forum.html">版块</a></li>
+        <li><a href="new.html">发帖</a></li>
+        <li><a href="members.html">会员</a></li>
+        <li><a href="about.html">关于</a></li>
+      </ul>
+      <div class="nav-auth" id="nav-auth"></div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" style="max-width:820px;">
+
+      <article class="post-block">
+        <div class="post-head" id="thread-author"></div>
+        <h1 id="thread-title"></h1>
+        <div class="thread-meta" id="thread-meta" style="margin-bottom:16px;"></div>
+        <div id="thread-body"></div>
+      </article>
+
+      <section class="post-block">
+        <h2 style="font-family:'Noto Serif SC',serif;font-size:19px;margin-bottom:16px;">全部回复</h2>
+        <div id="reply-list"></div>
+      </section>
+
+      <section class="post-block">
+        <h2 style="font-family:'Noto Serif SC',serif;font-size:19px;margin-bottom:16px;">写下回复</h2>
+        <form id="reply-form" novalidate>
+          <div class="form-row">
+            <label for="reply-content">回复内容</label>
+            <textarea id="reply-content" rows="4" placeholder="友好交流，至少写 5 个字"></textarea>
+            <p class="error-msg"></p>
+          </div>
+          <button type="submit" class="btn btn-primary">发表回复</button>
+          <div class="form-success" id="reply-success">回复已发布（前端演示，刷新后还原）。</div>
+        </form>
+      </section>
+
+      <nav class="detail-nav" id="thread-nav" style="display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--border);padding-top:24px;margin-top:24px;"></nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>© 2026 济医论坛 · 小型交流社区</div>
+      <div class="footer-links">
+        <a href="forum.html">版块</a>
+        <a href="new.html">发帖</a>
+        <a href="members.html">会员</a>
+        <a href="about.html">关于</a>
+        <a href="profile.html">个人主页</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

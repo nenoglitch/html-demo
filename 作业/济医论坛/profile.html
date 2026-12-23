@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人主页 · 济医论坛</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 统一导航 -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">济医·论坛</a>
+      <button class="nav-toggle" aria-label="打开菜单">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="forum.html">版块</a></li>
+        <li><a href="new.html">发帖</a></li>
+        <li><a href="members.html">会员</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li><a href="profile.html" class="active">个人主页</a></li>
+      </ul>
+      <div class="nav-auth" id="nav-auth"></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- 未登录提示卡片：去掉 hidden -->
+      <section class="section" id="guest-box">
+        <div class="guest-card">
+          <div class="guest-icon">🔒</div>
+          <h1>登录后查看个人主页</h1>
+          <p class="result-hint">个人资料、我的主题、收藏与回复记录，需要登录后才会显示。</p>
+          <div class="hero-actions" style="justify-content:center;">
+            <a class="btn btn-primary" href="login.html">登录</a>
+            <a class="btn btn-ghost" href="register.html">注册新账号</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 登录后展示的个人主页 -->
+      <div id="profile-container" hidden>
+        <section class="hero">
+          <div class="profile-hero">
+            <span class="avatar profile-avatar" id="user-avatar"></span>
+            <div class="profile-hero-text">
+              <span class="eyebrow">会员主页 · 友好交流</span>
+              <h1 id="user-name"></h1>
+              <div class="profile-sub">
+                <span class="badge" id="user-role"></span>
+                <span id="user-join-time"></span>
+              </div>
+              <p class="lead" id="user-bio"></p>
+              <div class="tag-group" id="user-tags"></div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="forum.html">浏览版块</a>
+            <a class="btn btn-ghost" href="new.html">发布新主题</a>
+            <button class="btn btn-ghost" id="edit-bio-btn">编辑简介</button>
+          </div>
+
+          <div class="stats" id="user-stats"></div>
+        </section>
+
+        <section class="section">
+          <div class="tab-wrap">
+            <div class="tab-header">
+              <button class="tab-btn active" data-type="threads">我的主题</button>
+              <button class="tab-btn" data-type="collects">我的收藏</button>
+              <button class="tab-btn" data-type="replies">我的回复</button>
+            </div>
+            <div class="tab-content">
+              <div class="thread-list" id="list-content"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>© 2026 济医论坛 · 小型校园交流社区</div>
+      <div class="footer-links">
+        <a href="forum.html">版块</a>
+        <a href="new.html">发帖</a>
+        <a href="members.html">会员</a>
+        <a href="about.html">关于</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

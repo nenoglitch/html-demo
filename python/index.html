@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>YOLO + LLM 测试</title>
+<style>
+body { padding: 20px; font-family: sans-serif; }
+#preview { border: 1px solid #ccc; max-width: 800px; }
+textarea { width: 600px; height: 100px; }
+button { margin: 5px; padding: 6px 12px; }
+</style>
+</head>
+<body>
+<h3>YOLOv8 物体检测</h3>
+<input type="file" id="imgFile" accept="image/*">
+<canvas id="preview"></canvas>
+
+<h3>LLM 测试</h3>
+<textarea id="prompt" placeholder="输入提问"></textarea><br>
+<button onclick="sendLlm()">发送</button>
+<pre id="llmResult"></pre>
+
+<script>
+const canvas = document.getElementById("preview");
+const ctx = canvas.getContext("2d");
+let img = null;
+
+document.getElementById("imgFile").onchange = async (e) => {
+    const f = e.target.files[0];
+    if (!f) return;
+    const form = new FormData();
+    form.append("file", f);
+    const res = await fetch("/api/detect", { method: "POST", body: form });
+    const data = await res.json();
+
+    img = new Image();
+    img.onload = () => {
+        canvas.width = img.width;
+        canvas.height = img.height;
+        ctx.drawImage(img, 0, 0);
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = "#ff3333";
+        ctx.fillStyle = "#ff3333";
+        ctx.font = "18px sans-serif";
+        for (const b of data.boxes) {
+            ctx.strokeRect(b.x1, b.y1, b.x2 - b.x1, b.y2 - b.y1);
+            ctx.fillText(`${b.class} ${b.conf.toFixed(2)}`, b.x1, b.y1 - 5);
+        }
+    };
+    img.src = URL.createObjectURL(f);
+};
+
+async function sendLlm() {
+    const prompt = document.getElementById("prompt").value;
+    const res = await fetch("/api/llm", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({ prompt })
+    });
+    const json = await res.json();
+    document.getElementById("llmResult").textContent = JSON.stringify(json, null, 2);
+}
+</script>
+</body>
+</html>

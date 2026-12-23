@@ -1,0 +1,79 @@
+{
+  "id": "5257611",
+  "name": "no name",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "48930676",
+      "name": "risk-forecast",
+      "font_class": "risk-forecast",
+      "unicode": "e608",
+      "unicode_decimal": 58888
+    },
+    {
+      "icon_id": "48930677",
+      "name": "work-order-management",
+      "font_class": "work-order-management",
+      "unicode": "e609",
+      "unicode_decimal": 58889
+    },
+    {
+      "icon_id": "33997764",
+      "name": "微波炉",
+      "font_class": "weibolu",
+      "unicode": "e625",
+      "unicode_decimal": 58917
+    },
+    {
+      "icon_id": "48930664",
+      "name": "alert",
+      "font_class": "alert",
+      "unicode": "e601",
+      "unicode_decimal": 58881
+    },
+    {
+      "icon_id": "48930665",
+      "name": "profile",
+      "font_class": "profile",
+      "unicode": "e602",
+      "unicode_decimal": 58882
+    },
+    {
+      "icon_id": "48930666",
+      "name": "messages",
+      "font_class": "messages",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "48930667",
+      "name": "feedback",
+      "font_class": "feedback",
+      "unicode": "e604",
+      "unicode_decimal": 58884
+    },
+    {
+      "icon_id": "48930668",
+      "name": "work-order",
+      "font_class": "work-order",
+      "unicode": "e605",
+      "unicode_decimal": 58885
+    },
+    {
+      "icon_id": "48930674",
+      "name": "alert-center",
+      "font_class": "alert-center",
+      "unicode": "e606",
+      "unicode_decimal": 58886
+    },
+    {
+      "icon_id": "48930675",
+      "name": "ai-assistant",
+      "font_class": "ai-assistant",
+      "unicode": "e607",
+      "unicode_decimal": 58887
+    }
+  ]
+}
